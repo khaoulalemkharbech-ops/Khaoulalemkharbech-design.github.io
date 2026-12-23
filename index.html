@@ -1,0 +1,422 @@
+
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio | Réseau et Système</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background: #0f172a;
+            color: #f1f5f9;
+            line-height: 1.6;
+        }
+
+        header {
+            background: #111c33;
+            padding: 20px 8%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
+
+        .logo {
+            color: #38bdf8;
+            font-size: 23px;
+            font-weight: bold;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin-left: 22px;
+            font-size: 14px;
+        }
+
+        nav a:hover {
+            color: #38bdf8;
+        }
+
+        section {
+            padding: 85px 10%;
+        }
+
+        .hero {
+            min-height: 85vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: flex-start;
+        }
+
+        .hero h1 {
+            font-size: 45px;
+            margin-bottom: 15px;
+        }
+
+        .hero h1 span {
+            color: #38bdf8;
+        }
+
+        .hero p {
+            color: #cbd5e1;
+            max-width: 650px;
+            margin-bottom: 25px;
+        }
+
+        .btn {
+            display: inline-block;
+            background: #0284c7;
+            color: white;
+            padding: 12px 25px;
+            border-radius: 6px;
+            text-decoration: none;
+            margin-right: 10px;
+        }
+
+        .btn:hover {
+            background: #0369a1;
+        }
+
+        .section-title {
+            font-size: 30px;
+            color: #38bdf8;
+            margin-bottom: 30px;
+        }
+
+        .about p {
+            color: #cbd5e1;
+            max-width: 850px;
+        }
+
+        .skills, .projects {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 20px;
+        }
+
+        .card {
+            background: #1e293b;
+            padding: 25px;
+            border-radius: 10px;
+            border: 1px solid #334155;
+            transition: 0.3s;
+        }
+
+        .card:hover {
+            transform: translateY(-5px);
+            border-color: #38bdf8;
+        }
+
+        .card h3 {
+            color: #38bdf8;
+            margin-bottom: 12px;
+        }
+
+        .card p, .card li {
+            color: #cbd5e1;
+            font-size: 14px;
+        }
+
+        .card ul {
+            padding-left: 20px;
+        }
+
+        .formation {
+            background: #1e293b;
+            padding: 25px;
+            border-left: 4px solid #38bdf8;
+            border-radius: 6px;
+        }
+
+        .formation p {
+            color: #cbd5e1;
+        }
+
+        .contact p {
+            margin-bottom: 12px;
+            color: #cbd5e1;
+        }
+
+        footer {
+            background: #111c33;
+            text-align: center;
+            padding: 25px;
+            color: #94a3b8;
+        }
+
+        @media(max-width: 768px) {
+            header {
+                flex-direction: column;
+                gap: 15px;
+            }
+
+            nav {
+                display: flex;
+                flex-wrap: wrap;
+                justify-content: center;
+                gap: 12px;
+            }
+
+            nav a {
+                margin: 0;
+            }
+
+            .hero h1 {
+                font-size: 32px;
+            }
+
+            section {
+                padding: 65px 7%;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- NAVIGATION -->
+    <header>
+        <div class="logo">MyPortfolio.</div>
+
+        <nav>
+            <a href="#home">Accueil</a>
+            <a href="#about">À propos</a>
+            <a href="#skills">Compétences</a>
+            <a href="#projects">Projets</a>
+            <a href="#formation">Formation</a>
+            <a href="#contact">Contact</a>
+        </nav>
+    </header>
+
+    <!-- ACCUEIL -->
+    <section class="hero" id="home">
+
+        <p>Bienvenue sur mon portfolio</p>
+
+        <h1>Bonjour, je suis <span>[Ton prénom]</span></h1>
+
+        <h2>Étudiante en Réseau et Système</h2>
+
+        <p>
+            Étudiante en deuxième année d'Infrastructure Digitale,
+            spécialité Réseau et Système à l'OFPPT.
+            Passionnée par les technologies informatiques,
+            l'administration des systèmes et les réseaux.
+            Je suis actuellement à la recherche d'un stage
+            pour développer mes compétences professionnelles.
+        </p>
+
+        <div>
+            <a href="#projects" class="btn">Voir mes projets</a>
+            <a href="#contact" class="btn">Me contacter</a>
+        </div>
+
+    </section>
+
+    <!-- À PROPOS -->
+    <section class="about" id="about">
+
+        <h2 class="section-title">À propos de moi</h2>
+
+        <p>
+            Je suis étudiante en deuxième année de formation
+            Infrastructure Digitale, option Réseau et Système.
+
+            Durant ma formation, j'ai acquis des connaissances
+            en configuration réseau, administration Windows Server,
+            Active Directory, DHCP et virtualisation.
+
+            J'ai également réalisé des travaux pratiques
+            avec Cisco Packet Tracer et Hyper-V.
+
+            Je souhaite effectuer un stage afin de mettre
+            en pratique mes connaissances et découvrir
+            le monde professionnel.
+        </p>
+
+    </section>
+
+    <!-- COMPÉTENCES -->
+    <section id="skills">
+
+        <h2 class="section-title">Mes compétences techniques</h2>
+
+        <div class="skills">
+
+            <div class="card">
+                <h3>Réseaux informatiques</h3>
+                <ul>
+                    <li>Adressage IPv4 / IPv6</li>
+                    <li>Modèle OSI</li>
+                    <li>VLAN et Trunk</li>
+                    <li>Routage</li>
+                    <li>Cisco Packet Tracer</li>
+                </ul>
+            </div>
+
+            <div class="card">
+                <h3>Administration système</h3>
+                <ul>
+                    <li>Windows Server</li>
+                    <li>Active Directory</li>
+                    <li>Gestion des utilisateurs</li>
+                    <li>GPO</li>
+                    <li>DHCP</li>
+                </ul>
+            </div>
+
+            <div class="card">
+                <h3>Virtualisation</h3>
+                <ul>
+                    <li>Hyper-V</li>
+                    <li>Création de machines virtuelles</li>
+                    <li>Configuration réseau virtuel</li>
+                </ul>
+            </div>
+
+            <div class="card">
+                <h3>Outils informatiques</h3>
+                <ul>
+                    <li>PowerShell</li>
+                    <li>Microsoft Word</li>
+                    <li>GitHub : en cours d'apprentissage</li>
+                </ul>
+            </div>
+
+        </div>
+
+        <p style="margin-top:20px;color:#94a3b8;font-size:13px">
+            Niveau : débutant, compétences acquises dans le cadre
+            de travaux pratiques et de la formation.
+        </p>
+
+    </section>
+
+    <!-- PROJETS -->
+    <section id="projects">
+
+        <h2 class="section-title">Mes projets</h2>
+
+        <div class="projects">
+
+            <div class="card">
+                <h3>Configuration réseau Cisco</h3>
+                <p>
+                    Configuration d'un réseau informatique
+                    avec Cisco Packet Tracer.
+                </p>
+                <p><strong>Outils :</strong> Cisco Packet Tracer</p>
+                <p><strong>Technologies :</strong> VLAN, Trunk, routage.</p>
+            </div>
+
+            <div class="card">
+                <h3>Administration Active Directory</h3>
+                <p>
+                    Travaux pratiques de création et
+                    administration d'un domaine Windows.
+                </p>
+                <p><strong>Outils :</strong> Windows Server, PowerShell</p>
+                <p><strong>Technologies :</strong> AD DS, OU, GPO.</p>
+            </div>
+
+            <div class="card">
+                <h3>Configuration DHCP</h3>
+                <p>
+                    Configuration d'un serveur DHCP
+                    pour l'attribution automatique des adresses IP.
+                </p>
+                <p><strong>Outils :</strong> Windows Server</p>
+                <p><strong>Technologies :</strong> DHCP, IPv4.</p>
+            </div>
+
+            <div class="card">
+                <h3>Virtualisation Hyper-V</h3>
+                <p>
+                    Création et configuration de machines
+                    virtuelles pour les travaux pratiques.
+                </p>
+                <p><strong>Outils :</strong> Hyper-V</p>
+                <p><strong>Technologies :</strong> VM, VHDX.</p>
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- FORMATION -->
+    <section id="formation">
+
+        <h2 class="section-title">Formation</h2>
+
+        <div class="formation">
+            <h3>Infrastructure Digitale – Réseau et Système</h3>
+            <p>OFPPT – ISGI Marrakech</p>
+            <p>Deuxième année – En cours</p>
+        </div>
+
+    </section>
+
+    <!-- LANGUES -->
+    <section id="languages">
+
+        <h2 class="section-title">Langues</h2>
+
+        <div class="skills">
+
+            <div class="card">
+                <h3>Arabe</h3>
+                <p>Courant</p>
+            </div>
+
+            <div class="card">
+                <h3>Français</h3>
+                <p>Débutant</p>
+            </div>
+
+            <div class="card">
+                <h3>Anglais</h3>
+                <p>Débutant</p>
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- CONTACT -->
+    <section class="contact" id="contact">
+
+        <h2 class="section-title">Contact</h2>
+
+        <p>Email : [Ton adresse email]</p>
+        <p>Téléphone : [Ton numéro]</p>
+        <p>Ville : [Ta ville]</p>
+
+        <p>
+            GitHub :
+            <a href="https://github.com/" target="_blank"
+               style="color:#38bdf8">
+                Mon profil GitHub
+            </a>
+        </p>
+
+    </section>
+
+    <footer>
+        <p>© 2026 - Portfolio personnel | Réseau et Système</p>
+    </footer>
+
+</body>
+</html>
